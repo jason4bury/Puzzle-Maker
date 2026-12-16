@@ -1,0 +1,21 @@
+{
+  "AppName": "Puzzle Maker",
+  "EntryScript": "src\\Puzzle-Maker.ps1",
+  "Icon": "assets\\Puzzle-Maker.ico",
+  "Side": "Home",
+  "Description": "PowerShell/WPF tool for making printable word searches, dingbats and anagrams with answer sheets",
+  "RequireAdmin": false,
+  "Release": {
+    "Files": {
+      "Puzzle-Maker.ps1": "src\\Puzzle-Maker.ps1",
+      "New-PuzzleMakerShortcut.ps1": "src\\New-PuzzleMakerShortcut.ps1",
+      "Puzzle Maker.cmd": "release\\Puzzle Maker.cmd",
+      "assets\\Puzzle-Maker.ico": "assets\\Puzzle-Maker.ico",
+      "assets\\Puzzle-Maker.png": "assets\\Puzzle-Maker.png",
+      "README.md": "README.md",
+      "CHANGELOG.md": "CHANGELOG.md",
+      "LICENSE": "LICENSE"
+    },
+    "Shortcut": "New-PuzzleMakerShortcut.ps1"
+  }
+}
