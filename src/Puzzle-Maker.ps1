@@ -1173,7 +1173,7 @@ WHAT IT DOES
 Puzzle Maker makes three kinds of puzzle to print and hand out: word searches, dingbats and anagrams. Each one prints straight from the app, or saves as two Word files, the puzzle and its answers, in a folder of its own. Word isn't needed to make them.
 
 WORD SEARCH
-Type a title and your words, one per line (spaces, hyphens and accents are fine: ICE CREAM goes in the grid as ICECREAM), or pick a ready-made list and press Load. Choose the grid size (8 x 8 up to 20 x 20) and how hard it is:
+Type a title and your words, one per line (spaces, hyphens and accents are fine: ICE CREAM goes in the grid as ICECREAM), or pick one of the 59 ready-made lists (A to Z: open the list and type a letter to jump to it) and press Load. Choose the grid size (8 x 8 up to 20 x 20) and how hard it is:
   Easy - words go across and down.
   Medium - across, down and backwards too.
   Hard - every way, diagonals included.
@@ -1184,7 +1184,7 @@ A dingbat is a word picture: HEAD written over HEELS is head over heels. Pick fr
 For Inside another word, the first box goes in the middle of the second; put a / in the second to say exactly where (LA/W).
 
 ANAGRAMS
-Type the answers, one per line. To give a hint, put it after a colon:  Paris: capital of France. Or load a ready-made list. Press Scramble: every answer comes out jumbled and never as itself. Keep the spaces between words keeps multi-word answers in words (ICE CREAM might be ECI MARCE); untick it to run the letters together. Show how many letters adds (3, 5) after each one.
+Type the answers, one per line. To give a hint, put it after a colon:  Paris: capital of France. Or load one of the 37 ready-made lists. Press Scramble: every answer comes out jumbled and never as itself. Keep the spaces between words keeps multi-word answers in words (ICE CREAM might be ECI MARCE); untick it to run the letters together. Show how many letters adds (3, 5) after each one.
 
 SAVE, WORD AND PRINT
 Save keeps the puzzle in My puzzles, so you can open it again and change it (Ctrl+S). Save to Word makes "<title>.docx" and "<title> - Answers.docx" in a folder named after the puzzle, inside the folder you choose the first time (Settings changes it). Print (Ctrl+P) prints the puzzle, the answers or both on your printer. Puzzle and Answers above the page show what will print.
@@ -1285,7 +1285,7 @@ $script:WordLists = [ordered]@{
     'Football'    = 'CORNER CROSSBAR DEFENDER DERBY DRIBBLE EXTRA_TIME FIXTURE FOUL FREE_KICK GOAL GOALKEEPER HAT_TRICK HEADER KICK_OFF LEAGUE MANAGER MIDFIELD OFFSIDE PENALTY PITCH REFEREE RED_CARD SCARF STRIKER SUBSTITUTE TACKLE TERRACE WHISTLE'
     'Food'        = 'APPLE BACON BISCUIT BREAD BUTTER CARROT CHEESE CHIPS CRUMPET CURRY CUSTARD DOUGHNUT GRAVY HONEY JELLY LASAGNE MUFFIN NOODLES OMELETTE PANCAKE PASTA PIZZA SAUSAGE SCONE SOUP TOAST TRIFLE YOGHURT'
     'Countries'   = 'ARGENTINA AUSTRALIA BRAZIL CANADA CHILE CHINA DENMARK EGYPT ENGLAND FRANCE GERMANY GREECE ICELAND INDIA IRELAND ITALY JAPAN KENYA MEXICO NORWAY PERU POLAND PORTUGAL SCOTLAND SPAIN SWEDEN TURKEY WALES'
-    '80s Music'   = 'ADAM_ANT BANANARAMA BLONDIE BOY_GEORGE BRONSKI_BEAT CULTURE_CLUB DEPECHE_MODE DURAN_DURAN EURYTHMICS HUMAN_LEAGUE KIM_WILDE MADNESS MADONNA NEW_ORDER PET_SHOP_BOYS PRINCE QUEEN SIMPLE_MINDS SOFT_CELL SPANDAU_BALLET TEARS_FOR_FEARS THE_CURE THE_JAM WHAM YAZOO'
+    '80s Music'   = 'ADAM_ANT BANANARAMA BOY_GEORGE CULTURE_CLUB DEPECHE_MODE DURAN_DURAN EURYTHMICS HUMAN_LEAGUE KIM_WILDE MADNESS MADONNA NEW_ORDER PET_SHOP_BOYS PRINCE SIMPLE_MINDS SOFT_CELL SPANDAU_BALLET TEARS_FOR_FEARS THE_CURE WHAM YAZOO'
     'Space'       = 'ALIEN ASTEROID ASTRONAUT COMET CRATER ECLIPSE GALAXY GRAVITY JUPITER LAUNCH MARS MERCURY METEOR MOON NEBULA NEPTUNE ORBIT PLANET ROCKET SATELLITE SATURN SOLAR STAR SUN TELESCOPE URANUS VENUS'
     'Seaside'     = 'ARCADE BEACH BEACH_HUT BUCKET CANDYFLOSS CRAB DECKCHAIR DONKEY FISH_AND_CHIPS ICE_CREAM LIFEGUARD LIGHTHOUSE PEBBLES PIER PROMENADE ROCK_POOL SANDCASTLE SEAGULL SEASHELL SPADE SUNHAT SUNSCREEN SURF TIDE TOWEL WAVES WINDBREAK'
     'Garden'      = 'BENCH BLOSSOM BULB COMPOST DAFFODIL DAISY FENCE GNOME GREENHOUSE HEDGE HOSE LAWN MOWER PATIO POND RAKE ROSE SEEDS SHED SPADE TROWEL TULIP WATERING_CAN WEEDS WHEELBARROW WORM'
@@ -1293,6 +1293,52 @@ $script:WordLists = [ordered]@{
     'Colours'     = 'AMBER BEIGE BLACK BLUE BROWN CRIMSON CYAN EMERALD GOLD GREEN GREY INDIGO LAVENDER LILAC MAGENTA MAROON NAVY ORANGE PINK PURPLE RED SCARLET SILVER TEAL TURQUOISE VIOLET WHITE YELLOW'
     'Sports'      = 'ARCHERY ATHLETICS BADMINTON BASEBALL BOWLS BOXING CRICKET CYCLING DARTS DIVING FENCING GOLF GYMNASTICS HOCKEY JUDO KARATE NETBALL ROWING RUGBY SAILING SKIING SNOOKER SQUASH SWIMMING TENNIS'
     'Easter'      = 'BASKET BONNET BUNNY CHICK CHOCOLATE DAFFODIL EASTER_EGG EGG_HUNT HOT_CROSS_BUN LAMB LILY MARCH_HARE NEST SIMNEL_CAKE SPRING TULIP'
+    'Halloween'            = 'BAT BLACK_CAT BROOMSTICK CAULDRON COBWEB COSTUME CREEPY FANG GHOST GHOUL GRAVEYARD HAUNTED MASK MONSTER MOON MUMMY OWL POTION PUMPKIN SKELETON SPIDER SPELL SWEETS TRICK_OR_TREAT VAMPIRE WEREWOLF WITCH ZOMBIE'
+    'Bonfire Night'        = 'BONFIRE BANGER CATHERINE_WHEEL FIREWORKS FLAME GUY_FAWKES GUNPOWDER HOT_DOG JACKET_POTATO NOVEMBER PARKIN ROCKET SMOKE SPARKLER TOFFEE_APPLE WOOLLY_HAT'
+    'Birds'                = 'BLACKBIRD BLUE_TIT BUZZARD CROW CUCKOO DUCK EAGLE FALCON FINCH GOOSE HERON KESTREL KINGFISHER MAGPIE NIGHTINGALE OWL PARROT PEACOCK PELICAN PIGEON PUFFIN ROBIN SPARROW STARLING SWALLOW SWAN THRUSH WOODPECKER WREN'
+    'Minibeasts'           = 'ANT APHID BEE BEETLE BUTTERFLY CATERPILLAR CENTIPEDE CRICKET DRAGONFLY EARWIG FLEA FLY GNAT GRASSHOPPER HORNET LADYBIRD MAYFLY MILLIPEDE MOSQUITO MOTH SLUG SNAIL SPIDER STICK_INSECT WASP WOODLOUSE WORM'
+    'Trees'                = 'ALDER APPLE ASH BEECH BIRCH CEDAR CHERRY CHESTNUT CYPRESS ELM FIR HAWTHORN HAZEL HOLLY LARCH LIME MAGNOLIA MAPLE OAK PALM PINE PLANE POPLAR REDWOOD ROWAN SPRUCE SYCAMORE WILLOW YEW'
+    'Flowers'              = 'BLUEBELL BUTTERCUP CARNATION CROCUS DAFFODIL DAHLIA DAISY FOXGLOVE FREESIA GERANIUM HYACINTH IRIS LAVENDER LILY LUPIN MARIGOLD ORCHID PANSY PEONY POPPY PRIMROSE ROSE SNOWDROP SUNFLOWER SWEET_PEA TULIP VIOLET'
+    'Fruit'                = 'APPLE APRICOT AVOCADO BANANA BLACKBERRY BLUEBERRY CHERRY COCONUT DAMSON FIG GOOSEBERRY GRAPE GRAPEFRUIT KIWI LEMON LIME LYCHEE MANGO MELON NECTARINE ORANGE PAPAYA PEACH PEAR PINEAPPLE PLUM RASPBERRY RHUBARB STRAWBERRY'
+    'Vegetables'           = 'ASPARAGUS AUBERGINE BEETROOT BROCCOLI CABBAGE CARROT CAULIFLOWER CELERY COURGETTE CUCUMBER GARLIC KALE LEEK LETTUCE MUSHROOM ONION PARSNIP PEAS PEPPER POTATO PUMPKIN RADISH SPINACH SPROUTS SWEDE SWEETCORN TURNIP'
+    'Cakes and puddings'   = 'BAKEWELL_TART BATTENBERG BROWNIE CHEESECAKE CRUMBLE CUPCAKE CUSTARD DOUGHNUT ECLAIR FLAPJACK FRUIT_CAKE GINGERBREAD JAM_ROLY_POLY MERINGUE MUFFIN PAVLOVA RICE_PUDDING ROCK_CAKE SCONE SPONGE SPOTTED_DICK SWISS_ROLL TRIFLE'
+    'In the kitchen'       = 'APRON BLENDER BOWL COLANDER CUPBOARD FORK FRIDGE FREEZER FRYING_PAN GRATER HOB JUG KETTLE KNIFE LADLE MICROWAVE MUG OVEN PLATE ROLLING_PIN SAUCEPAN SIEVE SINK SPATULA SPOON TEAPOT TIN_OPENER TOASTER WHISK'
+    'The body'             = 'ANKLE ARM BRAIN CHEEK CHIN EAR ELBOW EYEBROW FINGER FOOT HAND HEART HEEL HIP KNEE KNUCKLE LIVER LUNGS MOUTH NECK NOSE SHIN SHOULDER SKIN SPINE STOMACH THUMB TOE TONGUE WRIST'
+    'Transport'            = 'AEROPLANE AMBULANCE BICYCLE BOAT BUS CANOE CAR CARAVAN COACH FERRY FIRE_ENGINE HELICOPTER HOVERCRAFT LORRY MINIBUS MOTORBIKE ROCKET SCOOTER SHIP SUBMARINE TAXI TRACTOR TRAIN TRAM TRUCK UNDERGROUND VAN YACHT'
+    'On the farm'          = 'BARN BULL CALF CHICKEN COCKEREL COW DONKEY DUCK FARMER FIELD GOAT GOOSE HAY HEN HORSE LAMB MUD PIG PIGLET PLOUGH PONY SCARECROW SHEEP SHEEPDOG STABLE STRAW TRACTOR TURKEY'
+    'Pets'                 = 'BUDGIE CANARY CAT CHINCHILLA DOG FERRET GERBIL GOLDFISH GUINEA_PIG HAMSTER KITTEN LIZARD MOUSE PARROT PONY PUPPY RABBIT RAT SNAKE STICK_INSECT TERRAPIN TORTOISE'
+    'Dog breeds'           = 'BEAGLE BORDER_COLLIE BOXER BULLDOG CHIHUAHUA COCKER_SPANIEL CORGI DACHSHUND DALMATIAN GREAT_DANE GREYHOUND HUSKY JACK_RUSSELL LABRADOR POODLE PUG ROTTWEILER SAINT_BERNARD SCHNAUZER SPANIEL WHIPPET'
+    'Under the sea'        = 'ANEMONE CORAL CRAB DOLPHIN EEL JELLYFISH LOBSTER MANTA_RAY OCTOPUS OYSTER PLANKTON PRAWN SEAHORSE SEAL SEAWEED SHARK SHIPWRECK SHRIMP SQUID STARFISH STINGRAY TREASURE TURTLE URCHIN WHALE'
+    'Dinosaurs'            = 'ALLOSAURUS ANKYLOSAURUS BRACHIOSAURUS DIPLODOCUS FOSSIL IGUANODON JURASSIC MEGALOSAURUS PTERODACTYL RAPTOR SKELETON SPINOSAURUS STEGOSAURUS TRIASSIC TRICERATOPS TYRANNOSAURUS VELOCIRAPTOR'
+    'Musical instruments'  = 'BAGPIPES BANJO BASSOON BUGLE CASTANETS CELLO CLARINET CORNET CYMBALS DRUMS FLUTE GUITAR HARMONICA HARP KAZOO MANDOLIN OBOE ORGAN PIANO PICCOLO RECORDER SAXOPHONE TAMBOURINE TRIANGLE TROMBONE TRUMPET TUBA UKULELE VIOLIN XYLOPHONE'
+    'Clothes'              = 'BLOUSE BOOTS CARDIGAN COAT DRESS DUNGAREES GLOVES HAT HOODIE JACKET JEANS JUMPER LEGGINGS PYJAMAS SANDALS SCARF SHIRT SHORTS SKIRT SLIPPERS SOCKS SUIT SWEATSHIRT TIE TIGHTS TRAINERS TROUSERS WAISTCOAT'
+    'Rivers of Britain'    = 'AVON CLYDE DEE DERWENT EXE HUMBER IRWELL MERSEY OUSE SEVERN SPEY TAMAR TAY TEES TEST THAMES TRENT TWEED TYNE USK WEAR WYE'
+    'UK cities'            = 'ABERDEEN BATH BELFAST BIRMINGHAM BRIGHTON BRISTOL CAMBRIDGE CARDIFF CHESTER COVENTRY DERBY DURHAM EDINBURGH EXETER GLASGOW LEEDS LEICESTER LIVERPOOL LONDON MANCHESTER NEWCASTLE NORWICH OXFORD SHEFFIELD SWANSEA YORK'
+    'UK counties'          = 'CORNWALL CUMBRIA DERBYSHIRE DEVON DORSET DURHAM ESSEX FIFE GWYNEDD HAMPSHIRE KENT LANCASHIRE LINCOLNSHIRE NORFOLK NORTHUMBERLAND OXFORDSHIRE POWYS RUTLAND SHROPSHIRE SOMERSET STAFFORDSHIRE SUFFOLK SURREY SUSSEX WILTSHIRE YORKSHIRE'
+    'Mountains'            = 'ALPS ANDES BEN_NEVIS BLENCATHRA CAIRNGORMS EVEREST FUJI HELVELLYN HIMALAYAS KILIMANJARO MATTERHORN MONT_BLANC OLYMPUS PENNINES ROCKIES SCAFELL_PIKE SKIDDAW SNOWDON VESUVIUS'
+    '60s Music'            = 'BEATLES BEACH_BOYS CILLA DUSTY ELVIS HOLLIES KINKS LULU MERSEYBEAT MONKEES MOTOWN ROLLING_STONES SEARCHERS SHADOWS SUPREMES THE_ANIMALS THE_WHO TOM_JONES TWIST TROGGS'
+    '70s Music'            = 'ABBA BAY_CITY_ROLLERS BLONDIE BONEY_M BOWIE CARPENTERS DISCO ELO EAGLES GLAM HOT_CHOCOLATE KISS MUD PUNK QUEEN ROXY_MUSIC SLADE SMOKIE SWEET THE_JAM T_REX WINGS WIZZARD'
+    '90s Music'            = 'ALL_SAINTS BLUR BOYZONE BRITPOP GARBAGE JAMIROQUAI OASIS PULP RAVE SPICE_GIRLS STEPS SUEDE SUPERGRASS TAKE_THAT TEXAS THE_VERVE WESTLIFE'
+    'Summer holidays'      = 'BARBECUE CAMPING CARAVAN FLIP_FLOPS HOLIDAY ICE_LOLLY PADDLING_POOL PASSPORT PICNIC SANDALS SHORTS SUITCASE SUNCREAM SUNGLASSES SUNHAT SWIMSUIT TENT'
+    'Autumn'               = 'ACORN APPLES BONFIRE CHESTNUT CONKER CRISP FOG GOLDEN HARVEST HEDGEHOG LEAVES MIST MUSHROOM OCTOBER PUMPKIN RAKE SCARF SEPTEMBER SQUIRREL WELLIES'
+    'Winter'               = 'BLIZZARD BOOTS CHILLY COCOA FIRESIDE FROST GLOVES ICE ICICLE IGLOO JANUARY MITTENS PENGUIN SCARF SLEDGE SNOWBALL SNOWFLAKE SNOWMAN THERMAL WOOLLY'
+    'Board games'          = 'BACKGAMMON BINGO BISHOP CARDS CHECKMATE CHESS COUNTER DICE DOMINOES DRAUGHTS JIGSAW KING KNIGHT LUDO PAWN QUEEN ROOK SOLITAIRE SPINNER'
+    'Pirates'              = 'ANCHOR BOOTY CANNON CAPTAIN CHEST COMPASS CROWS_NEST CUTLASS DOUBLOON EYEPATCH FLAG GALLEON GOLD HOOK ISLAND JOLLY_ROGER MAP MATEY PARROT PLANK RUM SAIL SHIP SKULL SWORD TREASURE'
+    'Fairy tales'          = 'BEANSTALK CASTLE CINDERELLA DRAGON DWARF ELF FAIRY FROG GIANT GINGERBREAD GLASS_SLIPPER GOBLIN KING KNIGHT MAGIC MIRROR PRINCE PRINCESS PUMPKIN QUEEN RAPUNZEL SPELL TOWER TROLL WAND WITCH WOLF'
+    'Pantomime'            = 'ALADDIN BEANSTALK BUTTONS CINDERELLA DAME DICK_WHITTINGTON FAIRY_GODMOTHER GENIE GOLDILOCKS BEHIND_YOU HERO OH_NO_IT_ISNT PANTO PRINCE_CHARMING SLAPSTICK SNOW_WHITE UGLY_SISTERS VILLAIN WIDOW_TWANKEY'
+    'Nursery rhymes'       = 'BAA_BAA BO_PEEP CANDLESTICK CROOKED_MAN CURDS_AND_WHEY DIDDLE GRAND_OLD_DUKE HUMPTY_DUMPTY JACK_AND_JILL KING_COLE LITTLE_BOY_BLUE MISS_MUFFET MUFFIN_MAN PUSSY_CAT SPIDER TWINKLE WEE_WILLIE'
+    'Sweets and chocolate' = 'BONBON BUTTERSCOTCH CANDYFLOSS CARAMEL CHEWS FUDGE GOBSTOPPER GUMDROP HUMBUG JELLY_BABIES LIQUORICE LOLLIPOP MARSHMALLOW MINT NOUGAT PEAR_DROPS PRALINE ROCK SHERBET TOFFEE TRUFFLE'
+    'Breakfast'            = 'BACON BAKED_BEANS BLACK_PUDDING CEREAL COFFEE CORNFLAKES CROISSANT EGGS GRANOLA HASH_BROWN HONEY JAM KIPPERS MARMALADE MUESLI MUSHROOMS ORANGE_JUICE PORRIDGE SAUSAGE TEA TOAST TOMATO YOGHURT'
+    'Cheeses'              = 'BRIE CAMEMBERT CHEDDAR CHESHIRE GLOUCESTER EDAM EMMENTAL FETA GORGONZOLA GOUDA GRUYERE HALLOUMI LANCASHIRE MASCARPONE MOZZARELLA PARMESAN RED_LEICESTER RICOTTA ROQUEFORT STILTON WENSLEYDALE'
+    'Fish and chip shop'   = 'BATTER CHIPS COD CURRY_SAUCE FISHCAKE FRITTER GRAVY HADDOCK KETCHUP MUSHY_PEAS PICKLED_EGG PLAICE SALT SAUSAGE SAVELOY SCAMPI SCRAPS SPAM VINEGAR WRAPPED'
+    'Shapes'               = 'CIRCLE CONE CRESCENT CUBE CUBOID CYLINDER DIAMOND HEART HEXAGON KITE OCTAGON OVAL PENTAGON PRISM PYRAMID RECTANGLE RHOMBUS SPHERE SQUARE STAR TRAPEZIUM TRIANGLE'
+    'Tools'                = 'ALLEN_KEY AXE CHISEL CLAMP DRILL FILE HACKSAW HAMMER JIGSAW LADDER LEVEL MALLET NAILS PLANE PLIERS RASP SANDPAPER SAW SCREWDRIVER SCREWS SPANNER TAPE_MEASURE VICE WRENCH'
+    'Computers'            = 'BROWSER CABLE CHARGER CURSOR DESKTOP DOWNLOAD EMAIL FOLDER INTERNET KEYBOARD LAPTOP MEMORY MODEM MONITOR MOUSE PASSWORD PRINTER ROUTER SCREEN SOFTWARE SPEAKER TABLET UPDATE USB WEBCAM WIFI'
+    'Kings and queens'     = 'ALFRED ANNE CANUTE CHARLES EDWARD ELIZABETH GEORGE HAROLD HENRY JAMES JOHN MARY MATILDA RICHARD STEPHEN VICTORIA WILLIAM CROWN THRONE SCEPTRE CORONATION'
+    'Birthdays'            = 'BALLOONS BANNER CAKE CANDLES CARD CELEBRATE CONFETTI DISCO GAMES GIFT GUESTS INVITATION JELLY PARCEL PARTY PARTY_BAG PRESENT SING SURPRISE WISH'
+    'Weddings'             = 'AISLE BEST_MAN BOUQUET BRIDE BRIDESMAID CAKE CHURCH CONFETTI DRESS FIRST_DANCE GROOM HONEYMOON RECEPTION RINGS SPEECH TOAST VEIL VOWS'
+    'Doctor Who'           = 'CYBERMEN DALEK DAVROS GALLIFREY JUDOON K_NINE MASTER OOD REGENERATE RIVER_SONG SILURIAN SONIC SONTARAN TARDIS TIME_LORD UNIT WEEPING_ANGEL ZYGON'
+    'Olympic sports'       = 'ARCHERY ATHLETICS BADMINTON BOXING CANOEING CYCLING DIVING EQUESTRIAN FENCING GYMNASTICS HANDBALL HOCKEY JUDO MARATHON ROWING SAILING SHOOTING SWIMMING TAEKWONDO TRIATHLON VOLLEYBALL WEIGHTLIFTING WRESTLING'
 }
 
 $script:AnagramLists = [ordered]@{
@@ -1305,6 +1351,34 @@ $script:AnagramLists = [ordered]@{
     'Jobs'           = 'Teacher|Doctor|Nurse|Plumber|Baker|Butcher|Farmer|Pilot|Dentist|Electrician|Firefighter|Postman|Gardener|Chef|Hairdresser'
     'Sports'         = 'Football|Cricket|Tennis|Rugby|Snooker|Darts|Golf|Hockey|Netball|Swimming|Cycling|Boxing|Archery|Badminton|Table tennis'
     'Mixed bag'      = 'Teapot: in the kitchen|Umbrella: for the rain|Bicycle: two wheels|Lighthouse: by the sea|Pyjamas: for bed|Library: full of books|Snowflake: winter|Sandwich: lunch|Rainbow: after the rain|Carrot: for a snowman''s nose'
+    'UK cities'            = 'Manchester: England|Liverpool: England|Birmingham: England|Leeds: England|Bristol: England|Sheffield: England|Newcastle: England|Norwich: England|Oxford: England|Cambridge: England|York: England|Glasgow: Scotland|Aberdeen: Scotland|Swansea: Wales|Belfast: Northern Ireland'
+    'Football clubs'       = 'Arsenal: London|Chelsea: London|Tottenham: London|Liverpool: Merseyside|Everton: Merseyside|Bury: Lancashire|Burnley: Lancashire|Blackburn: Lancashire|Sunderland: North East|Middlesbrough: North East|Southampton: South coast|Brighton: South coast|Ipswich: East Anglia|Norwich: East Anglia|Celtic: Glasgow'
+    'Flowers'              = 'Daffodil|Tulip|Bluebell|Snowdrop|Sunflower|Primrose|Lavender|Carnation|Marigold|Poppy|Orchid|Daisy|Foxglove|Buttercup|Sweet pea'
+    'Trees'                = 'Oak|Willow|Sycamore|Chestnut|Beech|Birch|Maple|Holly|Hawthorn|Rowan|Spruce|Cedar|Poplar|Larch|Magnolia'
+    'Colours'              = 'Purple|Orange|Yellow|Scarlet|Crimson|Turquoise|Lavender|Maroon|Silver|Indigo|Magenta|Emerald|Violet|Navy blue|Lime green'
+    'Food and drink'       = 'Sandwich: lunch|Spaghetti: pasta|Pancake: Shrove Tuesday|Crumpet: toasted|Sausage: banger|Lasagne: pasta|Omelette: eggs|Porridge: oats|Biscuit: with a cuppa|Lemonade: fizzy|Custard: on pudding|Trifle: pudding|Coffee: drink|Cheddar: cheese|Fish and chips: Friday tea'
+    'The body'             = 'Shoulder|Elbow|Stomach|Finger|Thumb|Ankle|Knee|Wrist|Eyebrow|Tongue|Knuckle|Heart|Brain|Spine|Lungs'
+    'Musical instruments'  = 'Guitar|Piano|Violin|Trumpet|Drums|Flute|Clarinet|Trombone|Saxophone|Harp|Cello|Recorder|Ukulele|Tuba|Bagpipes'
+    'Weather'              = 'Thunder|Lightning|Rainbow|Drizzle|Blizzard|Hurricane|Tornado|Sunshine|Frost|Sleet|Breeze|Hailstones|Fog|Heatwave|Snowflake'
+    'Halloween'            = 'Pumpkin|Witch|Ghost|Skeleton|Vampire|Zombie|Cauldron|Broomstick|Spider|Mummy|Werewolf|Bat|Black cat|Haunted house|Trick or treat'
+    'Transport'            = 'Bicycle|Aeroplane|Helicopter|Submarine|Ambulance|Tractor|Motorbike|Scooter|Caravan|Ferry|Train|Lorry|Taxi|Tram|Hovercraft'
+    'Planets and space'    = 'Mercury: planet|Venus: planet|Earth: planet|Mars: planet|Jupiter: planet|Saturn: planet|Uranus: planet|Neptune: planet|Comet: icy visitor|Galaxy: billions of stars|Astronaut: space traveller|Rocket: lift-off|Telescope: for stargazing|Moon: goes round the Earth|Meteor: shooting star'
+    'In the kitchen'       = 'Kettle|Toaster|Teapot|Saucepan|Colander|Spatula|Whisk|Fridge|Freezer|Microwave|Ladle|Grater|Sieve|Rolling pin|Frying pan'
+    'Clothes'              = 'Jumper|Trousers|Cardigan|Scarf|Gloves|Slippers|Pyjamas|Waistcoat|Jacket|Dressing gown|Wellies|Socks|Shorts|Blouse|Trainers'
+    'Dog breeds'           = 'Labrador|Poodle|Beagle|Dalmatian|Greyhound|Spaniel|Bulldog|Boxer|Collie|Husky|Whippet|Terrier|Pug|Corgi|Dachshund'
+    'Easter'               = 'Chocolate|Bunny|Basket|Bonnet|Daffodil|Chick|Lamb|Easter egg|Hot cross bun|Spring|Nest|Tulip|Egg hunt|Simnel cake|Blossom'
+    'Seaside'              = 'Beach|Pier|Sandcastle|Seagull|Ice cream|Deckchair|Lighthouse|Promenade|Candyfloss|Bucket|Spade|Seashell|Rock pool|Donkey|Arcade'
+    'Sweets'               = 'Toffee: chewy|Fudge: crumbly|Liquorice: black and chewy|Humbug: striped mint|Lollipop: on a stick|Marshmallow: toast it on a fire|Sherbet: fizzy powder|Gobstopper: lasts for ages|Candyfloss: at the fair|Jelly babies: sweets with heads|Nougat: chewy with nuts|Truffle: chocolate|Caramel: golden and sticky|Pear drops: boiled sweets|Butterscotch: buttery sweet'
+    'Cheeses'              = 'Cheddar: Somerset|Stilton: blue|Wensleydale: Yorkshire|Brie: French|Camembert: French|Edam: Dutch|Gouda: Dutch|Feta: Greek|Halloumi: squeaky|Mozzarella: on pizza|Parmesan: on pasta|Red Leicester: orange|Cheshire: crumbly|Double Gloucester: rolled down a hill|Gorgonzola: Italian blue'
+    'Kings and queens'     = 'Victoria: 63 years on the throne|Elizabeth: two queens|Henry: eight of them|Alfred: the Great|Richard: the Lionheart|William: the Conqueror|Edward: the Confessor|George: six of them|Charles: the third|Anne: last Stuart|Matilda: the Empress|Canute: and the waves|Harold: 1066|James: the first Stuart in England|Stephen: and the Anarchy'
+    'Famous Britons'       = 'Shakespeare: playwright|Churchill: wartime prime minister|Newton: gravity|Darwin: evolution|Dickens: novelist|Nightingale: the lady with the lamp|Brunel: engineer|Austen: novelist|Turing: codebreaker|Attenborough: naturalist|Pankhurst: suffragette|Stephenson: the Rocket|Lennon: Beatle|Fleming: penicillin|Hawking: black holes'
+    'Doctor Who'           = 'Tardis: bigger on the inside|Dalek: exterminate|Cyberman: delete|Gallifrey: home planet|Sonic screwdriver: handy tool|Time Lord: what the Doctor is|Davros: Dalek creator|Sontaran: potato-headed soldier|Weeping Angel: don''t blink|The Master: old enemy|Regeneration: a new face|Companion: travels with the Doctor|Silurian: lizard people|Ood: offers to help|Zygon: shape-changer'
+    'Classic films'        = 'Casablanca: Bogart|Jaws: shark|Titanic: iceberg|Grease: Danny and Sandy|Rocky: boxer|Ghostbusters: who you gonna call|Gremlins: don''t feed after midnight|Chitty Chitty Bang Bang: flying car|Mary Poppins: nanny|The Italian Job: Minis|Star Wars: far, far away|Back to the Future: DeLorean|Toy Story: Woody and Buzz|Brief Encounter: railway station|Goldfinger: Bond'
+    'TV soaps'             = 'EastEnders: Albert Square|Coronation Street: Weatherfield|Emmerdale: the Dales|Hollyoaks: Chester|Brookside: Liverpool close|Neighbours: Ramsay Street|Home and Away: Summer Bay|Crossroads: motel|Doctors: Letherbridge|Dallas: Southfork|Dynasty: Carringtons|Byker Grove: youth club|Casualty: Holby|The Archers: radio|Pobol y Cwm: Welsh'
+    'British sitcoms'      = 'Only Fools and Horses: Peckham|Dad''s Army: Walmington-on-Sea|Fawlty Towers: Torquay hotel|Porridge: Slade Prison|Blackadder: cunning plan|Red Dwarf: mining ship|The Good Life: Surbiton|Open All Hours: corner shop|Steptoe and Son: rag and bone|Last of the Summer Wine: Holmfirth|Gavin and Stacey: Barry Island|The Royle Family: the sofa|Keeping Up Appearances: Bouquet|Hi-de-Hi: holiday camp|One Foot in the Grave: I don''t believe it'
+    'Breakfast'            = 'Porridge|Cornflakes|Croissant|Marmalade|Toast|Bacon|Sausage|Black pudding|Baked beans|Kippers|Muesli|Yoghurt|Orange juice|Scrambled eggs|Hash brown'
+    'Tools'                = 'Hammer|Screwdriver|Spanner|Chisel|Pliers|Hacksaw|Drill|Mallet|Sandpaper|Wrench|Ladder|Tape measure|Spirit level|Allen key|Paintbrush'
+    'Nursery rhymes'       = 'Humpty Dumpty: sat on a wall|Jack and Jill: went up the hill|Little Bo Peep: lost her sheep|Miss Muffet: sat on a tuffet|Old King Cole: merry old soul|Baa Baa Black Sheep: three bags full|Hickory Dickory Dock: the mouse ran up|Twinkle Twinkle: little star|Hey Diddle Diddle: the cow jumped over|Little Boy Blue: come blow your horn|Mary Mary: quite contrary|Wee Willie Winkie: runs through the town|Pat-a-cake: baker''s man|The Muffin Man: Drury Lane|Incy Wincy Spider: up the spout'
 }
 
 # The dingbat layouts. Uses2: whether the second box means something.
@@ -2671,10 +2745,12 @@ try {
     $ui.Logo.Source = Get-AssetImage 'Puzzle-Maker.png'
 
     # Lists and choices.
-    foreach ($k in $script:WordLists.Keys) { [void]$ui.WsTheme.Items.Add($k) }
+    # A-Z, so the long lists are easy to look through (typing a letter jumps to it).
+    foreach ($k in @($script:WordLists.Keys | Sort-Object)) { [void]$ui.WsTheme.Items.Add($k) }
     $ui.WsTheme.SelectedIndex = 0
-    foreach ($k in $script:AnagramLists.Keys) { [void]$ui.AnTheme.Items.Add($k) }
+    foreach ($k in @($script:AnagramLists.Keys | Sort-Object)) { [void]$ui.AnTheme.Items.Add($k) }
     $ui.AnTheme.SelectedIndex = 0
+    foreach ($c in $ui.WsTheme, $ui.AnTheme) { $c.MaxDropDownHeight = 520; $c.IsTextSearchEnabled = $true }
     foreach ($s in 8..20) { [void]$ui.WsSize.Items.Add($s) }
     $ui.WsSize.SelectedItem = 15
     $ui.WsLevel.SelectedIndex = 1

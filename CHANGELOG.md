@@ -10,9 +10,9 @@ All notable changes to this project are documented here. The format follows
 First release.
 
 ### Added
-- Word search: title, your own words (one a line, spaces/hyphens/accents fine) or 13 ready-made lists (Load replaces or adds), grid 8 x 8 to 20 x 20, Easy (across and down) / Medium (and backwards) / Hard (every way, diagonals too), Make it, Shuffle again, and a report of words too long or with no room, repeated or too short. Answers ring every word in highlighter colours and grey the other letters.
+- Word search: title, your own words (one a line, spaces/hyphens/accents fine) or 59 ready-made lists in A to Z order (Load replaces or adds), grid 8 x 8 to 20 x 20, Easy (across and down) / Medium (and backwards) / Hard (every way, diagonals too), Make it, Shuffle again, and a report of words too long or with no room, repeated or too short. Answers ring every word in highlighter colours and grey the other letters.
 - Dingbats: a bank of 144 with search (type Christmas for the 12 Christmas ones), Add to puzzle (or double-click), Random 12, order with up/down, Remove and Clear all. Make your own from 15 layouts (just the words, stacked, over a line, backwards, repeated, big and small, inside another word, upside down, diagonal, going up, going down, spaced out, crossed out, in a box, in a mirror) with a live preview; Keep in my bank / Remove from my bank.
-- Anagrams: answers with optional hints after a colon, 9 ready-made lists, Scramble (never the answer itself; warns when every letter is the same), Keep the spaces between words, Show how many letters, Show the hints.
+- Anagrams: answers with optional hints after a colon, 37 ready-made lists in A to Z order, Scramble (never the answer itself; warns when every letter is the same), Keep the spaces between words, Show how many letters, Show the hints.
 - The page as it prints beside every puzzle, with a Puzzle / Answers switch.
 - Print (the puzzle, the answers or both) and Save to Word: "<title>.docx" and "<title> - Answers.docx" in a folder of their own inside the folder you choose the first time (Windows 11 folder picker; nothing chosen for you). Word isn't needed to make them.
 - My puzzles: Save (Ctrl+S), search, open (double-click) and delete to the Recycle Bin; asks before replacing or closing with unsaved puzzles.
