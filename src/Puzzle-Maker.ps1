@@ -7,7 +7,7 @@
 
     Word search: your own words or a ready-made list, a grid from 8 x 8 to 20 x 20, Easy (across and
     down), Medium (and backwards) or Hard (and diagonally). Dingbats: a bank of word pictures (HEAD over
-    HEELS and the like) to pick from, or make your own from 14 layouts. Anagrams: your answers, with
+    HEELS and the like) to pick from, or make your own from 15 layouts. Anagrams: your answers, with
     optional hints, scrambled so none comes out as itself. Every puzzle prints, saves as two Word files
     (the puzzle and its answers, in a folder of its own) and keeps in My puzzles to open again.
 
@@ -1180,7 +1180,7 @@ Type a title and your words, one per line (spaces, hyphens and accents are fine:
 Press Make it. Any word that's longer than the grid, or that wouldn't fit, is listed under the buttons and left off the sheet; a bigger grid or fewer words fixes it. Shuffle again lays the same words out a new way. Answers shows where every word is.
 
 DINGBATS
-A dingbat is a word picture: HEAD written over HEELS is head over heels. Pick from the bank on the left (search it by answer or word, double-click or Add to puzzle, or Random 12 for a ready-made set), then put them in order with the arrows. Make your own: pick a layout (stacked, over a line, backwards, repeated, big and small, inside another word, upside down, diagonal, going up, going down, spaced out, crossed out or in a box), type the words and the answer, and press Add to puzzle. Keep in my bank saves it for next time; Remove from my bank takes away one of yours (the ready-made ones stay).
+A dingbat is a word picture: HEAD written over HEELS is head over heels. Pick from the bank on the left (search it by answer or word, or type Christmas for the Christmas ones; double-click or Add to puzzle, or Random 12 for a ready-made set), then put them in order with the arrows. Make your own: pick a layout (stacked, over a line, backwards, repeated, big and small, inside another word, upside down, diagonal, going up, going down, spaced out, crossed out, in a box or in a mirror), type the words and the answer, and press Add to puzzle. Keep in my bank saves it for next time; Remove from my bank takes away one of yours (the ready-made ones stay).
 For Inside another word, the first box goes in the middle of the second; put a / in the second to say exactly where (LA/W).
 
 ANAGRAMS
@@ -1323,9 +1323,10 @@ $script:DingbatLayouts = [ordered]@{
     Spaced     = @{ Name = 'Spaced out';                        Uses2 = $false; Help = 'Gaps between the letters: O P E N (wide open).' }
     Crossed    = @{ Name = 'Crossed out';                       Uses2 = $false; Help = 'A line through the words: WORD (crossword).' }
     Box        = @{ Name = 'In a box';                          Uses2 = $true;  Help = 'The first box goes inside a box, the second outside it: JACK (jack in the box).' }
+    Mirror     = @{ Name = 'In a mirror (flipped)';             Uses2 = $false; Help = 'The words flipped left to right, as in a mirror: IMAGE (mirror image).' }
 }
 
-# The bank: Layout | first words | second words | times | answer
+# The bank: Layout | first words | second words | times | answer | group (optional, e.g. Christmas)
 $script:DingbatBankText = @'
 Over|HEAD|HEELS||Head over heels
 Over|MIND|MATTER||Mind over matter
@@ -1403,12 +1404,80 @@ Plain|HE ART|||Broken heart
 Plain|TEA 4 2|||Tea for two
 Plain|GSGE|||Scrambled eggs
 Plain|NIFGELES|||Mixed feelings
+Plain|SO WE'RE UP|||We're in the soup
+Plain|PLEASANT CCU|||Nice to see you
+Inside|SYLVESTER|DR. / MARTENS||Puss in boots
+Plain|BUV-1LL|||Abominable (a bomb in a bull)
+Plain|NOW IN HERE|||In the middle of nowhere
+UpsideDown|MARIAN|||Maiden over
+Stacked|LAP/LAP/→ LAP ←|||The last lap
+UpsideDown|PULL|||Pullover
+Stacked|ROSE/DAFFODIL/TULIP/DAISY|||A bunch of flowers
+Plain|GRA 12" VE|||One foot in the grave
+Plain|___AGEMENT|||The invisible man
+GoingDown|BUR|||Rub up the wrong way
+Repeated|DUTCH||2|Double Dutch
+Mirror|IMAGE|||Mirror image
+Plain|ICE³|||Ice cube
+Mirror|SCHOOL|||Back to school
+Repeated|TROUBLE||2|Double trouble
+Plain|REC ORD|||Broken record
+Stacked|AID ←/AID/AID|||First aid
+Plain|LI   NK|||Broken link
+BigSmall|DR.|do||Dr Dolittle
+Stacked|LEM/ADE|||Lemonade
+Stacked|CUT/CUT  CUT|||A cut above the rest
+Plain|PREIST|||A clerical error
+Stacked|HIS/HAT|||A bit of this and a bit of that
+Plain|WETHER|||A bad spell (under the weather)
+Stacked|WHEEL/WHEEL/WHEEL/WHEEL|DRIVE||Four-wheel drive
+Stacked|GIVE  GET/GIVE  GET/GIVE  GET/GIVE  GET|||Forgive and forget
+Stacked|LITTLE/LITTLE/LATE/LATE|||Too little, too late
+Repeated|BOB||2|Two bob
+Repeated|POD||3|Tripod
+Plain|ACRIML|||Criminal (a crim in AL)
+Plain|POT00000000|||Potatoes (pot eight O's)
+Plain|MATH THE|||The aftermath
+Plain|LANG4UAGE|||Foreign language
+Plain|O_ER_T_O_|||Painless operation
+Inside|FORK|RO/AD||Fork in the road
+Plain|0D0O0M0|||Dominoes
+Stacked|ABCDEFGHJMO/PQRSTUVWXYZ|||Missing link
+Reversed|SEATDRIVER|||Back-seat driver
+Stacked|plans/plasn/plsna/plsna|||A change of plans
+Stacked|COVER/COP|||Undercover cop
+Plain|CCCCCCC|||The seven seas
+Plain|LE / VEL|||Split level
+Stacked|ABCDEFGHIJKLM/NOPQRSTVWXYZ|||Missing you
+Plain|LU   CKY|||Lucky break
+Plain|HE'S HIMSELF|||He's beside himself
+Over|0|M.D./PH.D./B.SC.||Three degrees below zero
+Stacked|KNEE/LIGHTS|||Neon lights
+Plain|YOU JUST ME|||Just between you and me
+Plain|PRO MISE|||Broken promise
+Stacked|TO   CH/U|||You're out of touch
+Stacked|1, 2, 3 ... 38/39, 40 LIFE|||Life begins at 40
+Plain|UP 8|||Up before eight
+GoingDown|OVATION|||Standing ovation
+Over|STAND  TAKE  MINE  TAKING|I  YOU  2  MY||I understand you undertake to undermine my undertaking
+BigSmall|DONKEY|→ donkey||Little donkey|Christmas
+Stacked|HODRIVEME/XMAS  XMAS/XMAS  XMAS|||Driving home for Christmas|Christmas
+Inside|FRANK|SEN/SE||Frankincense|Christmas
+Over|FIR|HERE  HERE/HERE||Presents under the tree|Christmas
+Stacked|+/OUTLET|||Advent (add vent)|Christmas
+Plain|NOE|||Noel (no L)|Christmas
+Stacked|Grrrr/+/2.54cms|||The Grinch (grr + inch)|Christmas
+Stacked|JINGLE →/← JINGLE/JINGLE → END|||Jingle all the way|Christmas
+Stacked|HORROR/DEC 24TH|||The Nightmare Before Christmas|Christmas
+Stacked|EVE  EVE  EVE/HOLLY  HOLLY/→ CAROL|||A Christmas carol|Christmas
+Stacked|CARIBBEAN/OFFSPRING/HEY  HI  HELLO|||Season's greetings (sea sons greetings)|Christmas
+Stacked|CHRISTMAS/CHRISTMAS/CHRISTMAS/CHRISTMAS/→ CHRISTMAS|||Last Christmas|Christmas
 '@
 
-function New-Dingbat([string]$Layout, [string]$Text, [string]$Text2, [int]$N, [string]$Answer, [bool]$Mine = $false) {
+function New-Dingbat([string]$Layout, [string]$Text, [string]$Text2, [int]$N, [string]$Answer, [bool]$Mine = $false, [string]$Group = '') {
     if (-not $script:DingbatLayouts.Contains($Layout)) { $Layout = 'Plain' }
     if ($N -lt 2) { $N = 2 }; if ($N -gt 9) { $N = 9 }
-    return [pscustomobject]@{ Layout = $Layout; Text = $Text; Text2 = $Text2; N = $N; Answer = $Answer; Mine = $Mine }
+    return [pscustomobject]@{ Layout = $Layout; Text = $Text; Text2 = $Text2; N = $N; Answer = $Answer; Mine = $Mine; Group = $Group }
 }
 
 function Get-DingbatBank {
@@ -1417,7 +1486,7 @@ function Get-DingbatBank {
     foreach ($line in ($script:DingbatBankText -split "`r?`n")) {
         if (-not $line.Trim()) { continue }
         $f = $line.Split('|')
-        $bank.Add((New-Dingbat $f[0] $f[1] $f[2] $(if ($f[3]) { [int]$f[3] } else { 2 }) $f[4]))
+        $bank.Add((New-Dingbat $f[0] $f[1] $f[2] $(if ($f[3]) { [int]$f[3] } else { 2 }) $f[4] $false $(if ($f.Count -gt 5) { $f[5] } else { '' })))
     }
     foreach ($d in @(Read-MyDingbat)) { $bank.Add($d) }
     return , $bank
@@ -1629,6 +1698,7 @@ function New-DingbatVisual($D, [string]$Ink = $script:PaperInk) {
             [void]$g.Children.Add($line)
             return $g
         }
+        'Mirror' { $t = & $tb $text; $t.LayoutTransform = New-Object Windows.Media.ScaleTransform -1, 1; return $t }
         'Box' {
             $sp = New-Object Windows.Controls.StackPanel; $sp.Orientation = 'Horizontal'
             $b = New-Object Windows.Controls.Border
@@ -2060,7 +2130,7 @@ STYLES
               <TextBlock Style="{StaticResource Label}" Margin="0,0,0,4" Text="Title"/>
               <TextBox x:Name="DbTitle" Style="{StaticResource ClearBox}"/>
               <TextBlock Style="{StaticResource Label}" x:Name="DbBankLabel" Text="The bank"/>
-              <TextBox x:Name="DbSearch" Style="{StaticResource ClearBox}" ToolTip="Find by answer or by the words in it"/>
+              <TextBox x:Name="DbSearch" Style="{StaticResource ClearBox}" ToolTip="Find by answer or by the words in it. Type Christmas for the Christmas ones."/>
             </StackPanel>
             <WrapPanel DockPanel.Dock="Bottom" Margin="0,10,0,0">
               <Button x:Name="DbAdd" Style="{StaticResource Accent}" Content="Add to puzzle" ToolTip="Adds the ones picked in the bank (Ctrl+click picks more than one)"/>
@@ -2275,7 +2345,7 @@ function New-BankRow($D) {
     $a = New-Object Windows.Controls.TextBlock; $a.Text = $D.Answer; $a.TextWrapping = 'Wrap'; $a.FontWeight = 'SemiBold'; $a.Foreground = Get-Brush 'Ink'
     [void]$sp.Children.Add($a)
     $l = New-Object Windows.Controls.TextBlock
-    $l.Text = $script:DingbatLayouts[$D.Layout].Name + $(if ($D.Mine) { '  ·  yours' } else { '' })
+    $l.Text = $script:DingbatLayouts[$D.Layout].Name + $(if ($D.Group) { "  ·  $($D.Group)" } else { '' }) + $(if ($D.Mine) { '  ·  yours' } else { '' })
     $l.Foreground = Get-Brush 'Soft'; $l.FontSize = 12; $l.TextWrapping = 'Wrap'
     [void]$sp.Children.Add($l)
     [void]$dock.Children.Add($sp)
@@ -2289,7 +2359,7 @@ function Show-Bank {
     $ui.DbBank.Items.Clear()
     $n = 0
     foreach ($d in $script:Bank) {
-        if ($q -and "$($d.Answer) $($d.Text) $($d.Text2)" -notlike "*$q*") { continue }
+        if ($q -and "$($d.Answer) $($d.Text) $($d.Text2) $($d.Group)" -notlike "*$q*") { continue }
         [void]$ui.DbBank.Items.Add((New-BankRow $d)); $n++
     }
     $ui.DbBankLabel.Text = if ($q) { "The bank: $n of $($script:Bank.Count) found" } else { "The bank: $($script:Bank.Count) dingbats" }
