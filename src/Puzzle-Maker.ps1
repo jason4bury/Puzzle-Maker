@@ -659,6 +659,7 @@ function Get-AppSetting {
         Paper        = 'A4'       # A4 or Letter
         Window       = ''         # left,top,width,height,maximised
         LastTab      = '0'
+        SizeVersion  = ''         # '2' once the window has had the bigger v1.00 size
     }
     if (Test-Path -LiteralPath $script:SettingsPath) {
         try {
@@ -1071,7 +1072,7 @@ $script:Styles = @'
 # ---------------------------------------------------------------------------
 $script:MessageXaml = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        SizeToContent="Height" Width="500" ResizeMode="NoResize" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
+        SizeToContent="Height" Width="560" ResizeMode="NoResize" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
         FontFamily="Segoe UI" FontSize="14" Background="{Card}" Foreground="{Ink}">
   <Window.Resources>
 STYLES
@@ -1128,7 +1129,7 @@ $script:AboutXaml = @'
   <Window.Resources>
 STYLES
   </Window.Resources>
-  <StackPanel Margin="22" MaxWidth="440">
+  <StackPanel Margin="24" MaxWidth="490">
     <StackPanel Orientation="Horizontal">
       <Image x:Name="AboutLogo" Width="64" Height="64" Margin="0,0,16,0" RenderOptions.BitmapScalingMode="HighQuality"/>
       <StackPanel VerticalAlignment="Center">
@@ -1201,7 +1202,7 @@ On this PC in %APPDATA%\Puzzle Maker: settings.json, your saved puzzles (the puz
 function Show-Help {
     $x = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Width="760" Height="700" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
+        Width="840" Height="780" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
         FontFamily="Segoe UI" FontSize="13.5" Background="{Card}" Foreground="{Ink}">
   <Window.Resources>
 STYLES
@@ -1990,7 +1991,7 @@ function Get-PreviewXaml([string]$P) {
 
 $mainXaml = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Width="1400" Height="940" MinWidth="1100" MinHeight="720" WindowStartupLocation="CenterScreen"
+        Width="1540" Height="1030" MinWidth="1180" MinHeight="780" WindowStartupLocation="CenterScreen"
         FontFamily="Segoe UI" FontSize="14" Background="{Page}" Foreground="{Ink}">
   <Window.Resources>
 STYLES
@@ -2017,7 +2018,7 @@ STYLES
 
       <TabItem Header="Word search">
         <Grid Margin="22,18,22,16">
-          <Grid.ColumnDefinitions><ColumnDefinition Width="420"/><ColumnDefinition Width="22"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+          <Grid.ColumnDefinitions><ColumnDefinition Width="450"/><ColumnDefinition Width="22"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
           <DockPanel>
             <StackPanel DockPanel.Dock="Top">
               <TextBlock Style="{StaticResource Label}" Margin="0,0,0,4" Text="Title"/>
@@ -2053,7 +2054,7 @@ STYLES
 
       <TabItem Header="Dingbats">
         <Grid Margin="22,18,22,16">
-          <Grid.ColumnDefinitions><ColumnDefinition Width="380"/><ColumnDefinition Width="18"/><ColumnDefinition Width="320"/><ColumnDefinition Width="22"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+          <Grid.ColumnDefinitions><ColumnDefinition Width="410"/><ColumnDefinition Width="18"/><ColumnDefinition Width="345"/><ColumnDefinition Width="22"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
           <DockPanel>
             <StackPanel DockPanel.Dock="Top">
               <TextBlock Style="{StaticResource Label}" Margin="0,0,0,4" Text="Title"/>
@@ -2094,7 +2095,7 @@ STYLES
                 </StackPanel>
                 <TextBlock Style="{StaticResource Label}" Margin="0,8,0,4" Text="Answer"/>
                 <TextBox x:Name="DbAnswer" Style="{StaticResource ClearBox}"/>
-                <Border Background="White" CornerRadius="6" Height="96" Margin="0,10,0,0" BorderBrush="{Line}" BorderThickness="1">
+                <Border Background="White" CornerRadius="6" Height="104" Margin="0,10,0,0" BorderBrush="{Line}" BorderThickness="1">
                   <ContentControl x:Name="DbOwnPreview" HorizontalAlignment="Center" VerticalAlignment="Center"/>
                 </Border>
                 <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
@@ -2110,7 +2111,7 @@ STYLES
 
       <TabItem Header="Anagrams">
         <Grid Margin="22,18,22,16">
-          <Grid.ColumnDefinitions><ColumnDefinition Width="420"/><ColumnDefinition Width="22"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+          <Grid.ColumnDefinitions><ColumnDefinition Width="450"/><ColumnDefinition Width="22"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
           <DockPanel>
             <StackPanel DockPanel.Dock="Top">
               <TextBlock Style="{StaticResource Label}" Margin="0,0,0,4" Text="Title"/>
@@ -2333,7 +2334,7 @@ function Update-OwnDingbat {
     $ui.DbLayoutHelp.Text = $lay.Help
     $ui.DbText2Box.IsEnabled = $lay.Uses2
     $ui.DbTimesBox.Visibility = if ($d.Layout -eq 'Repeated') { 'Visible' } else { 'Collapsed' }
-    $ui.DbOwnPreview.Content = if ($d.Text -or $d.Text2) { New-DingbatFit $d 290 84 } else { $null }
+    $ui.DbOwnPreview.Content = if ($d.Text -or $d.Text2) { New-DingbatFit $d 315 92 } else { $null }
 }
 
 function Test-OwnDingbat($D) {
@@ -2498,7 +2499,7 @@ function Invoke-Print([string]$Prefix, [Windows.Controls.Button]$Button) {
 
 $script:SettingsXaml = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Width="560" SizeToContent="Height" ResizeMode="NoResize" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
+        Width="630" SizeToContent="Height" ResizeMode="NoResize" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
         FontFamily="Segoe UI" FontSize="14" Background="{Card}" Foreground="{Ink}">
   <Window.Resources>
 STYLES
@@ -2571,13 +2572,21 @@ try {
         $l = [double]$saved[0]; $tp = [double]$saved[1]; $wd = [double]$saved[2]; $ht = [double]$saved[3]
         $vs = [Windows.SystemParameters]::VirtualScreenWidth; $vh = [Windows.SystemParameters]::VirtualScreenHeight
         $vl = [Windows.SystemParameters]::VirtualScreenLeft; $vt = [Windows.SystemParameters]::VirtualScreenTop
+        # v1.00 made the windows bigger: a size saved before that grows to the new size once (never past the screen).
+        if ($script:Settings.SizeVersion -ne '2') {
+            $area = [Windows.SystemParameters]::WorkArea
+            $wd = [Math]::Max($wd, [Math]::Min($area.Width, 1540)); $ht = [Math]::Max($ht, [Math]::Min($area.Height, 1030))
+            if ($l + $wd -gt $area.Right) { $l = [Math]::Max($area.Left, $area.Right - $wd) }
+            if ($tp + $ht -gt $area.Bottom) { $tp = [Math]::Max($area.Top, $area.Bottom - $ht) }
+        }
         if ($wd -ge $window.MinWidth -and $ht -ge $window.MinHeight -and $l -ge $vl - 50 -and $tp -ge $vt - 50 -and $l + 200 -le $vl + $vs -and $tp + 100 -le $vt + $vh) {
             $window.WindowStartupLocation = 'Manual'; $window.Left = $l; $window.Top = $tp; $window.Width = $wd; $window.Height = $ht
             if ($saved.Count -ge 5 -and $saved[4] -eq '1') { $window.WindowState = 'Maximized' }
         }
-    } else {
+    }
+    if ($window.WindowStartupLocation -ne 'Manual') {
         $area = [Windows.SystemParameters]::WorkArea
-        $window.Width = [Math]::Min($area.Width, 1400); $window.Height = [Math]::Min($area.Height, 940)
+        $window.Width = [Math]::Min($area.Width, 1540); $window.Height = [Math]::Min($area.Height, 1030)
     }
 
     $ui = @{}
@@ -2773,6 +2782,7 @@ try {
                 $script:Settings.Window = '{0},{1},{2},{3},{4}' -f [int]$b.Left, [int]$b.Top, [int]$b.Width, [int]$b.Height, $(if ($window.WindowState -eq 'Maximized') { 1 } else { 0 })
             }
             $script:Settings.LastTab = "$($ui.Tabs.SelectedIndex)"
+            $script:Settings.SizeVersion = '2'
             Save-AppSetting
         })
     $window.Add_ContentRendered({
