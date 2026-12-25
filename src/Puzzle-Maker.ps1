@@ -34,7 +34,7 @@ $ErrorActionPreference = 'Stop'
 # The version lives here and in CHANGELOG.md; Build.cmd stops if they disagree.
 # Two-digit minor: 1.00, 1.01 ... 1.10. The release folder is "Puzzle Maker v<version>".
 $script:AppName     = 'Puzzle Maker'
-$script:AppVersion  = '1.00'
+$script:AppVersion  = '1.01'
 $script:Description = 'PowerShell/WPF tool for making printable word searches, dingbats and anagrams with answer sheets'
 $script:Copyright   = 'Copyright (c) 2026 Jason Rhodes'
 $script:RepoUrl     = 'https://github.com/jason4bury/Puzzle-Maker'
@@ -1180,17 +1180,17 @@ Type a title and your words, one per line (spaces, hyphens and accents are fine:
 Press Make it. Any word that's longer than the grid, or that wouldn't fit, is listed under the buttons and left off the sheet; a bigger grid or fewer words fixes it. Shuffle again lays the same words out a new way. Answers shows where every word is.
 
 DINGBATS
-A dingbat is a word picture: HEAD written over HEELS is head over heels. Pick from the bank on the left (search it by answer or word, or type Christmas for the Christmas ones; double-click or Add to puzzle, or Random 12 for a ready-made set), then put them in order with the arrows. Make your own: pick a layout (stacked, over a line, backwards, repeated, big and small, inside another word, upside down, diagonal, going up, going down, spaced out, crossed out, in a box or in a mirror), type the words and the answer, and press Add to puzzle. Keep in my bank saves it for next time; Remove from my bank takes away one of yours (the ready-made ones stay).
+A dingbat is a word picture: HEAD written over HEELS is head over heels. Pick from the bank on the left (search it by answer or word, or type Christmas for the Christmas ones; double-click or Add to puzzle, or Random 12 for a ready-made set), then put them in order with the arrows. Clear all takes every dingbat out of the puzzle (it asks first). Make your own: pick a layout (stacked, over a line, backwards, repeated, big and small, inside another word, upside down, diagonal, going up, going down, spaced out, crossed out, in a box or in a mirror), type the words and the answer, and press Add to puzzle. Keep in my bank saves it for next time; Remove from my bank takes away one of yours (the ready-made ones stay).
 For Inside another word, the first box goes in the middle of the second; put a / in the second to say exactly where (LA/W).
 
 ANAGRAMS
-Type the answers, one per line. To give a hint, put it after a colon:  Paris: capital of France. Or load one of the 37 ready-made lists. Press Scramble: every answer comes out jumbled and never as itself. Keep the spaces between words keeps multi-word answers in words (ICE CREAM might be ECI MARCE); untick it to run the letters together. Show how many letters adds (3, 5) after each one.
+Type the answers, one per line. To give a hint, put it after a colon:  Paris: capital of France. Or load one of the 37 ready-made lists. Press Scramble: every answer comes out jumbled and never as itself. Scramble again jumbles them a new way. Keep the spaces between words keeps multi-word answers in words (ICE CREAM might be ECI MARCE); untick it to run the letters together. Show how many letters adds (3, 5) after each one.
 
 SAVE, WORD AND PRINT
 Save keeps the puzzle in My puzzles, so you can open it again and change it (Ctrl+S). Save to Word makes "<title>.docx" and "<title> - Answers.docx" in a folder named after the puzzle, inside the folder you choose the first time (Settings changes it). Print (Ctrl+P) prints the puzzle, the answers or both on your printer. Puzzle and Answers above the page show what will print.
 
 MY PUZZLES
-Every puzzle you've saved, newest first. Search with the box at the top; Open (or double-click) puts it back in its own tab; Delete sends it to the Recycle Bin.
+Every puzzle you've saved, newest first. Search with the box at the top; Open (or double-click) puts it back in its own tab; Delete sends it to the Recycle Bin. Open the sheets folder opens the folder your Word sheets are saved in.
 
 SETTINGS AND LOOK
 Settings has the folder for Word sheets, the paper size (A4 or US Letter) and the look: Light, Dark or the same as Windows (used from the next start). Settings stays open after Save.

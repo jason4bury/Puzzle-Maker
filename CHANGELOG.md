@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.01] - 2026-12-25
+
+### Changed
+- **Help** now names every button: Clear all (dingbats), Scramble again and Open the sheets folder.
+
 ## [1.00] - 2026-12-16
 First release.
 
