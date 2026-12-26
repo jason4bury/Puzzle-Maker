@@ -34,7 +34,7 @@ $ErrorActionPreference = 'Stop'
 # The version lives here and in CHANGELOG.md; Build.cmd stops if they disagree.
 # Two-digit minor: 1.00, 1.01 ... 1.10. The release folder is "Puzzle Maker v<version>".
 $script:AppName     = 'Puzzle Maker'
-$script:AppVersion  = '1.01'
+$script:AppVersion  = '1.02'
 $script:Description = 'PowerShell/WPF tool for making printable word searches, dingbats and anagrams with answer sheets'
 $script:Copyright   = 'Copyright (c) 2026 Jason Rhodes'
 $script:RepoUrl     = 'https://github.com/jason4bury/Puzzle-Maker'
@@ -619,7 +619,7 @@ public class Docx {
         try {
             if (File.Exists(path)) File.Delete(path);
             File.Move(tmp, path);
-        } catch { try { File.Delete(tmp); } catch { } throw; }
+        } catch { try { File.Delete(tmp); } catch { /* best effort: the temp file may already be gone; the real error is thrown on */ } throw; }
     }
 
     static void Put(ZipArchive zip, string name, string text) {
@@ -687,7 +687,7 @@ function Test-DarkLook {
         'Dark' { return $true }
         'System' {
             try { return ([int](Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' -Name AppsUseLightTheme -ErrorAction Stop).AppsUseLightTheme -eq 0) }
-            catch { return $false }
+            catch { return $false }  # deliberate: the Windows light/dark setting cannot be read, so the light look
         }
         default { return $false }
     }
